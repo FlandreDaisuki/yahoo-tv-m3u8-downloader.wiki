@@ -6,10 +6,14 @@
     * Stream #0:0: Video: h264 ([33][0][0][0] / 0x0021), yuv420p, **1920x1080** [SAR 1:1 DAR 16:9], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn, 90k tbc
     * Encoding settings: bitrate=2914 / vbv_maxrate=3681 / vbv_bufsize=7363
     * Audio bit rate: 192kbps (Constant)
-* **中畫質/預設畫質** (/tripleplay4us/...A3_35.m3u8)
+* **預設畫質** (/tripleplay4us/...A3_35.m3u8)
     * Stream #0:0: Video: h264 ([33][0][0][0] / 0x0021), yuv420p, **960x540** [SAR 1:1 DAR 16:9], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn, 90k tbc
     * Encoding settings: bitrate=870 / vbv_maxrate=1069 / vbv_bufsize=2138
     * Audio bit rate: 129kbps (Constant)
+* **中畫質** (/tripleplay4us/...A3_36.m3u8)
+    * Stream #0:0: Video: h264 ([33][0][0][0] / 0x0021), yuv420p, **640x360** [SAR 1:1 DAR 16:9], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn, 90k tbc
+    * Encoding settings: bitrate=624 / vbv_maxrate=805 / vbv_bufsize=1611
+    * Audio bit rate: 64.5 Kbps (Constant)
 * **低畫質** (/tripleplay4us/...A3_34.m3u8)
     * Stream #0:0: Video: h264 ([33][0][0][0] / 0x0021), yuv420p, **640x360** [SAR 1:1 DAR 16:9], q=2-31, 23.98 fps, 23.98 tbr, 90k tbn, 90k tbc
     * Encoding settings: bitrate=328 / vbv_maxrate=389 / vbv_bufsize=778
